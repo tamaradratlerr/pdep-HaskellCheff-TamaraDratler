@@ -66,7 +66,7 @@ esVegano :: Plato -> Bool
 esVegano unPlato = ingredientesCumplenRequisito unPlato (esIngredienteAnimal)
 
 
---PREGUNTAR si esta función es innecesariamente rebuscada: yo solamente queria usar composición pero con los || no se puede
+--PREGUNTAR si esta función es innecesariamente rebuscada: yo solamente queria usar composición pero con los || no se puede asi que medio me lo rebsuqué
 esIngredienteAnimal :: Ingrediente -> Bool
 esIngredienteAnimal ingrediente = (\x -> ingredientePresente "Carne" x || ingredientePresente "Huevos" x || ingredientePresente "Alimento Lácteo" x) $ ingrediente
 
